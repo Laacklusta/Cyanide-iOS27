@@ -2977,7 +2977,12 @@ BOOL settings_device_supported(void)
         settings_compare_system_version(@"26.0") != NSOrderedAscending &&
         settings_compare_system_version(@"26.0.1") != NSOrderedDescending;
 
-    return ios17to18 || ios26;
+    // iOS 27 backend: Terminus (ANE HWX parser bug), exact device/build profiles.
+    BOOL ios27 =
+        settings_compare_system_version(@"27.0") != NSOrderedAscending &&
+        settings_compare_system_version(@"27.2.1") != NSOrderedDescending;
+
+    return ios17to18 || ios26 || ios27;
 }
 
 NSString *settings_unsupported_message(void)
@@ -2991,7 +2996,7 @@ NSString *settings_unsupported_message(void)
                 "(iPhone 17 and newer, M5 iPad Pro) blocks the kernel exploit "
                 "this relies on.";
     }
-    return [NSString stringWithFormat:@"Not supported on iOS %@. Supported: iOS/iPadOS 17.0-18.7.1 or 26.0-26.0.1.", version];
+    return [NSString stringWithFormat:@"Not supported on iOS %@. Supported: iOS/iPadOS 17.0-18.7.1, 26.0-26.0.1 (DarkSword), or 27.0-27.2.1 (Terminus, exact device/build profile only).", version];
 }
 
 // Stage timing for the apply log. Each settings_progress() closes the previous

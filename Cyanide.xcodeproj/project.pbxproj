@@ -303,6 +303,10 @@
 				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = x86_64;
 				GENERATE_INFOPLIST_FILE = YES;
 				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/Cyanide/terminus/sources/krw",
+					"$(SRCROOT)/Cyanide/terminus/sources/kaslr",
+					"$(SRCROOT)/Cyanide/terminus/third_party/libgrabkernel2/include",
+					"$(SRCROOT)/Cyanide/terminus/third_party/partial/include",
 				);
 				INFOPLIST_FILE = Cyanide/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = Cyanide;
@@ -364,6 +368,10 @@
 				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = x86_64;
 				GENERATE_INFOPLIST_FILE = YES;
 				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/Cyanide/terminus/sources/krw",
+					"$(SRCROOT)/Cyanide/terminus/sources/kaslr",
+					"$(SRCROOT)/Cyanide/terminus/third_party/libgrabkernel2/include",
+					"$(SRCROOT)/Cyanide/terminus/third_party/partial/include",
 				);
 				INFOPLIST_FILE = Cyanide/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = Cyanide;
@@ -559,6 +567,10 @@
 				);
 				GENERATE_INFOPLIST_FILE = YES;
 				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/Cyanide/terminus/sources/krw",
+					"$(SRCROOT)/Cyanide/terminus/sources/kaslr",
+					"$(SRCROOT)/Cyanide/terminus/third_party/libgrabkernel2/include",
+					"$(SRCROOT)/Cyanide/terminus/third_party/partial/include",
 				);
 				INFOPLIST_FILE = Cyanide/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "Cyanide VPhone";
