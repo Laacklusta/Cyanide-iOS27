@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "profile_key": "iphone18,3-24a437",
+  "identity": {
+    "product_name": "iPhone 17",
+    "machine_identifier": "iPhone18,3",
+    "ios_version": "27.0",
+    "build": "24A437",
+    "reported_model_number": "A3258",
+    "reported_part_number": "MG464B/A"
+  },
+  "firmware": {
+    "filename": "iPhone18,3_27.0_24A437_Restore.ipsw",
+    "sha256": "a5d1712e499c426798d0643f3d42b2a124c35ac33604b9996e77cbb7756e8215",
+    "source": "https://ipsw.dev/build/24A437/iPhone"
+  },
+  "terminus": {
+    "runtime_profile_enabled": false,
+    "krw_supported": false,
+    "status": "identity-only-unvalidated",
+    "reason": "No independently verified iPhone18,3-specific runtime evidence is available in this record. Do not infer or inherit device-specific runtime parameters from another product identifier."
+  },
+  "validation": {
+    "required_before_runtime_enablement": [
+      "Verify exact machine identifier and build on-device.",
+      "Obtain independently sourced iPhone18,3-specific evidence for every required runtime component.",
+      "Review compatibility on the exact device and build.",
+      "Add regression coverage proving unknown or mismatched targets fail closed."
+    ]
+  },
+  "references": [
+    "https://github.com/blacktop/ipsw-diffs/tree/main/27_0_24A435_vs_27_0_24A437"
+  ]
+}
