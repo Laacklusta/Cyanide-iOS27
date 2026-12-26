@@ -26,5 +26,11 @@ workflows:
         script: |
           chmod +x build.sh scripts/*.sh
           ./build.sh
+      - name: Zip the IPA
+        script: |
+          cd build
+          for ipa in Cyanide-*.ipa; do
+            zip -qj "${ipa%.ipa}.zip" "$ipa"
+          done
     artifacts:
-      - build/Cyanide-*.ipa
+      - build/Cyanide-*.zip
